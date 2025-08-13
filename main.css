@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+button{
+    cursor: pointer;
+}
+
+.header {
+    padding: 18px 0;
+}
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.header__wrapper {
+    display: flex;
+    align-items: center;
+}
+.header__logo {
+    margin-right: auto; 
+}
+.header__menu {
+    display: flex;
+    gap: 32px;
+    margin-left: auto;
+}
+.header__menu-item {
+}
+.header__link {
+}
+.header__btn {
+}
